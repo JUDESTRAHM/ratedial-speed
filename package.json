@@ -1,0 +1,1 @@
+{"name":"ratedial-speed","version":"1.0.0","license":"MIT","private":true,"scripts":{"test":"node test/logic.test.js","lint":"web-ext lint","build":"web-ext build --overwrite-dest"}}
